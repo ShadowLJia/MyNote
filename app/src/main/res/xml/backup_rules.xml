@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!--
+    Google Play要求：明确指定备份规则
+    排除敏感数据文件
+    -->
+    <include domain="sharedpref" path="."/>
+    <exclude domain="sharedpref" path="notepad_prefs.xml"/>
+</full-backup-content>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">记事本</string>
+
+    <!-- Navigation -->
+    <string name="back">返回</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="ok">确定</string>
+    <string name="delete">删除</string>
+    <string name="clear">清除</string>
+    <string name="discard">放弃</string>
+
+    <!-- Note List Screen -->
+    <string name="add_note">添加笔记</string>
+    <string name="search">搜索</string>
+    <string name="search_notes">搜索笔记…</string>
+    <string name="settings">设置</string>
+    <string name="all_notes">全部</string>
+    <string name="empty_notes_title">暂无笔记</string>
+    <string name="empty_notes_description">点击右下角的按钮创建第一条笔记</string>
+
+    <!-- Note Edit Screen -->
+    <string name="new_note">新建笔记</string>
+    <string name="edit_note">编辑笔记</string>
+    <string name="note_title_hint">标题</string>
+    <string name="note_content_hint">开始输入内容…</string>
+    <string name="category_label">分类：</string>
+    <string name="pin">置顶</string>
+    <string name="unpin">取消置顶</string>
+    <string name="delete_note_title">删除笔记</string>
+    <string name="delete_note_message">确定要删除这条笔记吗？此操作无法撤销。</string>
+    <string name="unsaved_changes_title">未保存的更改</string>
+    <string name="unsaved_changes_message">您有未保存的更改，确定要离开吗？</string>
+
+    <!-- Category Names -->
+    <string name="category_personal">个人</string>
+    <string name="category_work">工作</string>
+    <string name="category_study">学习</string>
+    <string name="category_other">其他</string>
+
+    <!-- Settings Screen -->
+    <string name="data_management">数据管理</string>
+    <string name="total_notes">笔记总数</string>
+    <string name="notes_count">%d 条笔记</string>
+    <string name="clear_all_data">清除所有数据</string>
+    <string name="clear_all_data_desc">删除所有笔记数据，此操作无法撤销</string>
+    <string name="clear_data_title">清除数据</string>
+    <string name="clear_data_message">确定要清除所有数据吗？所有笔记将被永久删除。</string>
+
+    <!-- About Section -->
+    <string name="about">关于</string>
+    <string name="app_info">应用信息</string>
+    <string name="app_version">版本 %s</string>
+    <string name="app_description">一个简洁优雅的记事本应用，支持笔记分类和置顶功能。</string>
+    <string name="version_info">版本: %s</string>
+    <string name="privacy_policy">隐私政策</string>
+    <string name="privacy_policy_desc">查看我们的隐私政策</string>
+    <string name="copyright">© 2024 NotePad. All rights reserved.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_add_note">添加新笔记</string>
+    <string name="cd_note_menu">笔记菜单</string>
+    <string name="cd_category_indicator">分类指示器</string>
+</resources>
